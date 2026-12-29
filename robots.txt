@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blockbuster1234.github.io/jump-mrio/sitemap.xml
